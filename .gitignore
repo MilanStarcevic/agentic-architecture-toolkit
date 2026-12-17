@@ -1,0 +1,33 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# Python validation environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Claude Code settings and working state
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Local environment / credentials (examples may be committed if sanitized)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Project-specific sensitive inputs; do not commit this directory.
+docs/input/private/
+
+# Local logs and temporary output
+*.log
+*.tmp
