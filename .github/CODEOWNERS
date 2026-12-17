@@ -1,0 +1,11 @@
+# Optional owner definitions for review-sensitive framework files.
+# This file deliberately contains comments only; no GitHub handles have been assigned.
+# Replace the examples with actual users or teams authorized for the repository.
+#
+# /AGENTS.md                         @your-org/architecture-maintainers
+# /CLAUDE.md                         @your-org/architecture-maintainers
+# /.claude/skills/                   @your-org/architecture-maintainers
+# /docs/architecture/                @your-org/architecture-maintainers
+# /scripts/                          @your-org/architecture-maintainers
+#
+# CODEOWNERS does not, by itself, make approval a required merge gate.
